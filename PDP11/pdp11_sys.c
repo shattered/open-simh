@@ -123,6 +123,11 @@ extern DEVICE kmc_dev;
 extern DEVICE uca_dev, ucb_dev;
 extern DEVICE rom_dev;
 extern DEVICE ch_dev;
+extern DEVICE qx_dev;
+extern DEVICE qv_dev;
+extern DEVICE qvm_dev;
+extern DEVICE qvti_dev;
+extern DEVICE qvto_dev;
 #ifdef USE_DISPLAY
 extern DEVICE ng_dev;
 extern DEVICE daz_dev;
@@ -210,6 +215,11 @@ DEVICE *sim_devices[] = {
     &ke_dev,
     &rom_dev,
     &ch_dev,
+    &qx_dev,
+    &qv_dev,
+    &qvm_dev,
+    &qvti_dev,
+    &qvto_dev,
 #ifdef USE_DISPLAY
     &ng_dev,
     &daz_dev,
